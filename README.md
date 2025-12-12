@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-Web Developer & Web Designer
+I am a software developer primarily specializing in web development! I mainly use react and have been programming for over 4 years. 
 
 *   🌍  Based in Toronto
 *   🖥️  See my portfolio at [jrchee.vercel.app](https://jrcheehu.vercel.app/)
