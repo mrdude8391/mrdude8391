@@ -1,5 +1,12 @@
 ## Hi there 👋
 
+Web Developer & Web Designer
+
+*   🌍  Based in Toronto
+*   🖥️  See my portfolio at [jrchee.vercel.app](https://jrcheehu.vercel.app/)
+*   ✉️  You can contact me at [jrcheehu@gmail.com](mailto:jrcheehu@gmail.com)
+  
+
 <!--
 **mrdude8391/mrdude8391** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
