@@ -1,11 +1,19 @@
 ## Hi there 👋
 
-I am a software developer primarily specializing in web development! I mainly use react and have been programming for over 4 years. 
+Biomedical engineer turned software developer primarily specializing in healthcare-software! Hands-on EMR experience and full-stack skills.
 
 *   🌍  Based in Toronto
 *   🖥️  See my portfolio at [jrchee.vercel.app](https://jrcheehu.vercel.app/)
 *   ✉️  You can contact me at [jrcheehu@gmail.com](mailto:jrcheehu@gmail.com)
-  
+
+Technologies
+
+- TypeScript
+- React
+- Next.js
+- C#/.NET
+- Python/FastAPI
+- PostgreSQL
 
 <!--
 **mrdude8391/mrdude8391** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
